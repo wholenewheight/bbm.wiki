@@ -9,13 +9,13 @@ application/json
 注意：接口调用成功之后1分钟之内，任务才会进入运行中，假如没有可用资源，状态会保持排队中。
 
 ## 请求参数
- { 
-     "key" : "用户KEY", 
-     "url" : "文章地址", 
-     "readCount" : 1000, 
-     "likeCount" : 100, 
-     "speed" : 100 
- }
+` { `
+     `"key" : "用户KEY", `
+     `"url" : "文章地址", `
+     `"readCount" : 1000, `
+     `"likeCount" : 100, `
+     `"speed" : 100 `
+ `}`
 
 ## 参数说明：
 key:用户在平台申请的Key
